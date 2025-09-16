@@ -1,0 +1,19 @@
+{
+    "login":{
+        "title": "Production management",
+        "language": "English",
+        "username": "Username",
+        "password": "Password",
+        "btnlogin": "Login",
+        "forgetpass": "Forget password ?",
+        "selectvi":"Vietnam",
+        "selecten":"English",
+        "formforget": "Restore password",
+        "nameforget": "Username",
+        "emailforget": "Email",
+        "btnok": "OK" ,
+        "btncancel": "Cancel",
+        "notication":"Password reset successful",
+        "notepass":"User please provide username and email link to recover password."
+        }
+}

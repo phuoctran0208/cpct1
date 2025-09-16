@@ -1,0 +1,281 @@
+/* Form login */
+.pagebody{
+    position: fixed;
+    height: 100%;
+    width: 100%;
+    display: flex;
+}
+.pagelogin{
+    height: 800px;
+    width: 800px;
+    margin: auto;
+    flex-direction: column;
+}
+.main{
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+.main__logo{
+    margin: auto;
+}
+.main__logo-item{
+    width: 150px;
+    height: 150px;
+    margin-bottom: 30px
+}
+.main__input{
+    display: flex;
+    flex-direction: column;
+}
+.main__input-group{
+    margin: auto;
+}
+.main__input-text{
+    min-width:300px;
+    height: 35px;
+    margin-top: 0px;
+    font-size: 1.6rem;
+    /* border-radius: 5px; */
+    color: var(--text-color);
+    outline: none;
+    padding: 0 30px;
+    border: 1px;
+    background-color: var(--white-color);
+}
+.main__input-text:focus{
+    border-color: var(--red-color);
+}
+.btn-login{
+    margin-top: 20px;
+    min-width: 300px;
+}
+.main__input-btn:hover{
+    background-color: var(--red-color);
+}
+.main__input-notication{
+    font-size: 1.4rem;
+    color: var(--text-color);
+    margin-top: 20px;
+}
+.footer{
+    display: flex;
+    margin-top: 50px;
+}
+.footer__forget{
+    margin: auto;
+    font-size: 1.4rem;
+    text-decoration: none;
+    color: var(--text-color);
+}
+.footer__forget:hover{
+    color: var(--orange-color);
+}
+.main__input-img{
+    position: absolute;
+    margin-top: 9px;
+    margin-left: 5px;
+    width:16px;
+    height:16px;
+}
+.main__input-img-eye{
+    position: absolute;
+    margin-top: 9px;
+    margin-left: -25px;
+    width:16px;
+    height:16px;
+}
+.nocation{
+    height: 30px;
+}
+.form__forget{
+    position:fixed;
+    height: 100%;   
+    width: 100%;
+    background-color: var(--bg-filler);
+    animation-duration: 0.5s;
+    display: flex;
+}
+.forget__pass{
+    width: 400px;
+    height: 100%;
+    background-color: var(--bg-color);
+    border-radius: 5px;
+    margin: auto;
+    padding: 0 0;
+    display: flex;
+    flex-direction: column;
+}
+.forget__pass-box{
+    width: 100%;
+    height: 40px;
+    margin-top: 0px;
+    background-color: var(--orange-color);
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    display: flex;
+    align-items: center;
+}
+.forget__pass-tittle{
+    margin-inline-end:0%;
+    margin-left: 40px;
+    padding: 0px 10px;
+    color: var(--white-color);
+    font-size: 1.6rem;
+}
+.input-forget{
+    margin: auto;
+    border: none;
+    min-width: 300px;
+    height: 35px;
+    font-size: 1.6rem;
+    color:var(--text-color);
+    padding: 0 40px;
+    outline: none;
+}
+.img-forget{
+    position: absolute;
+    height: 16px;
+    width: 16px;
+    margin-top: 8px;
+    transform: translate(10px,0);
+}
+.forget-name{
+    margin: auto;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.forget-email{
+    margin: auto;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.forget-notication{
+    margin: auto;
+    margin-bottom: 10px;
+    font-size: 1.6rem;
+    color: var(--text-color);
+}
+.btn-forget{
+    min-width: 300px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+.form-note{
+    margin: auto;
+    margin-top: 50px;
+    margin-bottom: 0;
+    width:  300px;
+    text-align: center;
+}
+.note{
+    font-size: 1.4rem;
+    color: var(--text-color);
+}
+.forget__logo{
+    margin: auto;
+    margin-top: 50px;
+    margin-bottom: 0;
+}
+.logo-forget{
+    height: 200px;
+    width: 200px;
+}
+.main__lang{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    height: 40px;
+    width: 130px;
+    background-color: var(--form-background);
+    border-radius: 5px;
+    display: flex;
+    cursor: pointer;
+}
+.main__lang-item{
+    margin: auto;
+    height: 30px;
+    width: 30px;
+}
+.main__lang-text{
+    margin: auto;
+    font-size: 1.6rem;
+    color: var(--text-color);
+    padding: 0 2px;
+}
+.main__lang-form{
+    position: absolute;
+    height: 100px;
+    width: 130px;
+    background-color: var(--form-background);
+    top: 40px;
+}
+.select-lang{
+    display: flex;
+    height: 40px;
+    width: auto;
+    margin-top: 10px;
+}
+.select-lang:hover{
+    background-color: var(--form-focus-background);
+}
+.lang-form-item{
+    margin: auto;
+    height: 30px;
+    width: 30px;
+}
+.lang-form-text{
+    margin: auto;
+    font-size: 1.6rem;
+    color: var(--text-color);
+    padding: 0 2px;
+}
+/* PC */
+@media (min-width: 1024px){
+    .forget__pass{
+        width: 600px;
+    }
+}                 
+/* Tablet */
+@media (min-width: 740px) and (max-width: 1023px){
+    .forget__pass{
+        width: 600px;
+    }
+}        
+/* Mobile */
+@media (max-width: 740px){
+    .forget__pass{
+        width: 100%;
+    }
+    .main__logo-item{
+        width: 80px;
+        height: 80px;
+        margin-top: 50px;
+    }
+    .main__lang{
+        height: 30px;
+        width: 100px;
+    }
+    .main__lang-item{
+        height: 20px;
+        width: 20px;
+    }
+    .main__lang-text{
+        font-size: 1.2rem;
+    }
+    .main__lang-form{
+        height: 80px;
+        width: 100px;
+        top: 30px;
+    }
+    .select-lang{
+        height: 30px;
+    }
+    .lang-form-item{
+        height: 20px;
+        width: 20px;
+    }
+    .lang-form-text{
+        font-size: 1.2rem;
+    }
+} 

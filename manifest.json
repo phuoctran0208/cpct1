@@ -1,0 +1,50 @@
+{
+	"name":"PWA",
+	"short_name":"PWA",
+	"start_url":"index.html",
+	"display":"standalone",
+	"background_color":"#5900b3",
+	"theme_color":"black",
+	"scope": ".",
+	"description":"Ứng dụng quản lí xuất hàng CPCT.",
+	"icons":[
+	{
+    "src":"images/icon-192x192.png",					 
+    "sizes":"192x192",
+    "type":"image/png"
+	},
+	{
+    "src":"images/icon-512x512.png",
+    "sizes":"512x512",
+    "type":"image/png"
+	},
+  {
+    "src":"images/icon-384x384.png",					 
+    "sizes":"384x384",
+    "type":"image/png"
+    },
+    {
+    "src":"images/icon-152x152.png",
+    "sizes":"152x152",
+    "type":"image/png"
+    }
+],
+"screenshots": [    
+   {
+
+     "src": "images/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Application"
+    },
+    {
+
+      "src": "images/icon-512x512.png",
+       "sizes": "512x512",
+       "type": "image/png",
+       "form_factor": "narrow",
+       "label": "Application"
+     }
+ ]
+}

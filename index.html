@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QUẢN LÍ SẢN XUẤT</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" integrity="sha512-NhSC1YmyruXifcj/KFRWoC561YpHpc5Jtzgvbuzx5VozKpWvQ+4nXhPdFgmx8xqexRcpAglTj9sIBWINXa8x5w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./assets/css/account.css">
+    <link rel="stylesheet" href="./assets/css/base.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <!-- Manifest File link -->
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <div class="pageaccount">
+        <div class="page">
+            <div class="page__top">
+                <div class="page__top-left">
+                    <image src="./assets/img/logo.png" name="Logo" class="page__left-logo"></image>
+                    <div id="menu" class="menu">
+                    <ul>
+                        <li><b href="#">LINE XUẤT HÀNG</b></li>
+                        <li><a href="#">ĐƠN HÀNG CHỜ</a></li>
+                    </ul>
+                    </div>
+                </div>
+                <div class="page__top-right">
+                    <image src="./assets/img/bell.png" name="Bell" class="page__right-bell"></image>
+                    <div class="page__right-btn">
+                        <p class="page__right-user">Nguyễn Văn Tèo</p>
+                    </div>
+                </div>
+            </div>
+            <div class="page__bottom">
+                <div class="page__bottom-form">
+                    <div class="page__bottom-box">
+                        <div class="page__bottom-title">Đơn hàng đang sản xuất</div>
+                    </div>
+                    <div class="page__bottom-body">
+                        <div class="page__bottom-head">  
+                            <div class="body-bar-left">
+                                <input type="text" class="input-search" placeholder="Tìm kiếm">
+                                <input type="button" class="main-btn form-btn-search" value="Tìm">
+                            </div>
+                            <div class="body-bar-right">
+                                <input type="button" class="main-btn form-btn-check" value="Kiểm tra mã vạch">
+                            </div>
+                        </div>
+                        <div class="page__bottom-data">
+                            <video id="barcode-detection-video"></video>
+                            <canvas id="canvas"></canvas>
+                            <div id="result"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer">
+                    <div class="footer__box">
+                        <image src="./assets/img/home.png" class="footer__box-icon"></image>
+                        <p class="footer__box-text">LINE XUẤT HÀNG</p>
+                    </div>
+                    <div class="footer__box">
+                        <image src="./assets/img/po.png" class="footer__box-icon"></image>
+                        <p class="footer__box-text">ĐƠN HÀNG CHỜ</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <form class="form__user" style="display:none;">
+        <div class="form__user-item form-user-info">
+            <image src="./assets/img/user.svg" class="form__user-icon"></image>
+            <p class="form__user-text">Cài đặt tài khoản</p>
+        </div>
+        <div class="form__user-item">
+            <image src="./assets/img/global.png" class="form__user-icon"></image>
+            <p class="form__user-text">Đổi ngôn ngữ</p>
+        </div>
+        <div class="form__user-item form-user-logout">
+            <image src="./assets/img/logout.png" class="form__user-icon"></image>
+            <p class="form__user-text">Đăng xuất</p>
+        </div>
+    </form>
+    <form class="form__filler form__info" style="display: none;">
+        <div class="form__info-form form-account">
+            <div class="form__info-box">
+                <image src="assets/img/back.png "class="img-back info-btn-cancel"></image> 
+                <p class="form__info-tittle">Cài đặt tài khoản</p>
+            </div>
+            <div class="form__info-input object-fisrt"> 
+                <image src="assets/img/login.png"class="form__info-img img-login"></image>      
+                <input type="text" class="form__info-text info-username" placeholder="Tên đăng nhập" disabled required>
+            </div>
+            <div class="form__info-input message"> 
+                <p class="message-error info-username-error"></p>
+            </div>
+            <div class="form__info-input"> 
+                <image src="assets/img/approved.png"class="form__info-img img-input"></image>      
+                <input type="text" class="form__info-text info-approved" placeholder="Phân quyền" disabled required>
+            </div>
+            <div class="form__info-input message"> 
+                <p class="message-error info-approved-error"></p>
+            </div>
+            <div class="form__info-input"> 
+                <image src="assets/img/user.svg"class="form__info-img img-input"></image>      
+                <input type="text" class="form__info-text info-lastname" placeholder="Họ hiển thị" required>
+            </div>
+            <div class="form__info-input message"> 
+                <p class="message-error info-lastname-error"></p>
+            </div>
+            <div class="form__info-input"> 
+                <image src="assets/img/user.svg"class="form__info-img img-input"></image>      
+                <input type="text" class="form__info-text info-firstname"  placeholder="Tên hiển thị" required>
+            </div>
+            <div class="form__info-input message"> 
+                <p class="message-error info-firstname-error"></p>
+            </div>
+            <div class="form__info-input"> 
+                <image src="assets/img/email.png"class="form__info-img img-input"></image>      
+                <input type="text" class="form__info-text info-email" placeholder="Email" required>
+            </div>
+            <div class="form__info-input message"> 
+                <p class="message-error info-email-error"></p>
+            </div>
+            <div class="form__info-input"> 
+                <image src="assets/img/pass.svg"class="form__info-img img-input"></image>      
+                <input type="password" class="form__info-text info-password" value="Password" disabled required>
+                <image src="assets/img/right.png"class="form__info-img img-eye info-btn-changepass"></image> 
+            </div>
+            <div class="form__info-input message"> 
+                <p class="message-error info-password-error"></p>
+            </div>
+            <div class="form-btn">
+                <input type="button" class="main-btn btn-user info-btn-save" value="Lưu">
+            </div>
+            <div class="form-loader info-form-loader">
+                <div class="loader info-loader" style="display: none;"></div>
+            </div>
+        </div>
+    </form>
+    <form class="form__filler form__changepass" style="display: none;">
+        <div class="form__info-form form-changepass">
+            <div class="form__info-box">
+                <image src="assets/img/back.png "class="img-back changepass-btn-cancel"></image> 
+                <p class="form__info-tittle">Đổi mật khẩu</p>
+            </div>
+            <div class="form__info-input object-fisrt"> 
+                <image src="assets/img/pass.svg"class="form__info-img img-input"></image>      
+                <input type="password" class="form__info-text changepass-oldpass" placeholder="Mật khẩu cũ"required>
+                <image src="assets/img/eye-dis.svg"class="form__info-img img-eye img-eye-oldpass"></image>  
+            </div>
+            <div class="form__info-input message"> 
+                <p class="message-error changepass-oldpass-error"></p>
+            </div>
+            <div class="form__info-input"> 
+                <image src="assets/img/key.png"class="form__info-img img-input"></image>      
+                <input type="password" class="form__info-text changepass-newpass" placeholder="Mật khẩu mới" required>
+                <image src="assets/img/eye-dis.svg"class="form__info-img img-eye img-eye-newpass"></image>  
+            </div>
+            <div class="form__info-input message"> 
+                <p class="message-error changepass-newpass-error"></p>
+            </div>
+            <div class="form__info-input"> 
+                <image src="assets/img/key.png"class="form__info-img img-input"></image>      
+                <input type="password" class="form__info-text changepass-renewpass"  placeholder="Xác nhận mật khẩu mới" required>
+                <image src="assets/img/eye-dis.svg"class="form__info-img img-eye img-eye-renewpass"></image>  
+            </div>
+            <div class="form__info-input message"> 
+                <p class="message-error changepass-renewpass-error"></p>
+            </div>
+            <div class="form-btn">
+                <input type="button" class="main-btn btn-user changepass-btn-save" value="Lưu">
+            </div>
+            <div class="form-loader">
+                <div class="loader changepass-loader" style="display: none;"></div>
+            </div>         
+        </div>
+    </form>
+    <form class="form__toast">
+    </form>
+    <form class="form__filler form__camera" style="display: none;">
+        <div class="form__info-form form-camera">
+            <div class="form__info-box">
+                <image src="assets/img/back.png "class="img-back camera-btn-cancel"></image> 
+                <p class="form__info-tittle">Quét mã vạch</p>
+            </div>
+        <div id="reader" style="width: 350px; margin: auto;"></div>
+        </div>
+    </form>
+    <script src="./configApp.js"></script>
+    <script src="./assets/javascript/base.js"></script>
+    <script src="./assets/javascript/account.js"></script>
+</body>
+</html>

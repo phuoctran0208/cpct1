@@ -1,0 +1,181 @@
+.page__bottom-info{
+    width: 800px;
+    height: 300px;
+    margin: auto;
+    margin-top: 50px;
+}
+.page__bottom-info1{
+    display: flex;
+}
+.page__bottom-text{
+    font-size: 1.6rem;
+    color: var(--black-color);
+    text-align: left;
+    margin-left: 70px;
+    padding: 10px 0;
+    flex: 1;
+}
+.page__bottom-input {
+    min-width: 450px;
+    height: 40px;
+    margin: auto;
+    padding: 10px 0;
+    font-size: 1.6rem;
+    flex: 1;
+    margin-right: 70px;
+}
+.page__bottom-btn{
+    width: 250px;
+    height: auto;
+    margin: auto;
+    display: flex;
+}
+.btn-user{
+    min-width: 300px;
+    margin: 0 5px;
+}
+.page__bottom-notication{
+    display: flex;
+    flex-direction: column;
+    height: 100px;
+}
+.page__input-notication{
+    margin: auto;
+    margin-bottom: 20px;
+    font-size: 1.6rem;
+}
+.footer{
+    position: fixed;
+    height: 60px;
+    width: 100%;
+    border-top: solid var(--orange-color) ;
+    bottom: 0;
+    display: flex;
+}
+.form-account{
+    margin: auto;
+    height: 90%;
+}
+.form__info{
+    animation-duration: 0.5s;
+}
+.form__changepass{
+    animation-duration: 0.5s;
+}
+.form-changepass{
+    margin: auto;
+    height: 100%;
+}
+.form__camera{
+    animation-duration: 0.5s;
+}
+.form-camera{
+    margin: auto;
+    height: 100%;
+}
+.img-login{
+    height: 18px;
+    width: 18px;
+}
+.img-input{
+    height: 16px;
+    width: 16px;
+}
+.img-eye{
+    height: 16px;
+    width: 16px;
+    margin-left: -35px;
+    cursor: pointer;
+}
+.input-search{
+    margin: 0 5px;
+    min-width: 100px;
+    font-size: 1.4rem;
+
+}
+/* PC */
+@media (min-width: 1024px){
+    .footer{
+        display: none;
+    }
+    .form-account{
+        width: 600px;
+    }
+    .form-changepass{
+        width: 600px;
+    }
+}                    
+/* Tablet */
+@media (min-width: 740px) and (max-width: 1023px){
+    .footer{
+        display: none;
+    }
+    .form-account{
+        width: 600px;
+    }
+    .form-changepass{
+        width: 600px;
+    }
+}        
+/* Mobile */
+@media (max-width: 740px){
+    .menu{
+        display: none;
+    }
+    .form-account{
+        width: 100%;
+    }
+    .form-changepass{
+        width: 100%;
+    }
+} 
+.changepass{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    border-radius: 10px;
+    background-color: var(--bg-filler);
+    display: flex;
+}
+.changpass___background{
+    background-color: var(--bg-color);
+    height: 450px;
+    width: 500px;
+    border-radius: 5px;
+    margin: auto;
+    margin-top: 150px;
+    display: flex;
+    flex-direction: column;
+}
+.input__pass{
+    width: 400px;
+    height: 40px;
+    padding: 0 10px;
+    font-size: 1.6rem;
+}
+.main__input-img-eye{
+    position: absolute;
+    margin-top: 10px;
+    margin-left: -25px;
+    width:16px;
+    height:16px;
+}
+.page__input-oldpass{
+    margin: auto;
+    margin-bottom: 10px;
+}
+.page__input-newpass{
+    margin: auto;
+    margin-bottom: 10px;
+}
+.page__input-renewpass{
+    margin: auto;
+    margin-bottom: 10px;
+}
+.page_pass_notication{
+    margin: auto;
+    height: 50px;
+}
+.page__right-user:hover{
+    cursor: pointer;
+}

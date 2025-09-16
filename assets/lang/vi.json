@@ -1,0 +1,19 @@
+{
+    "login":{
+        "title": "Quản lí sản xuất",
+        "language": "Tiếng việt",
+        "username": "Tên đăng nhập",
+        "password": "Mật khẩu",
+        "btnlogin": "Đăng nhập",
+        "forgetpass": "Quên mật khẩu ?",
+        "selectvi": "Tiếng việt",
+        "selecten": "Tiếng anh",
+        "formforget": "Khôi phục mật khẩu",
+        "nameforget": "Tên đăng nhập",
+        "emailforget": "Email",
+        "btnok": "Đồng ý" ,
+        "btncancel": "Hủy bỏ",
+        "notication":"Đặt lại mật khẩu thành công",
+        "notepass":"Người dùng vui lòng cung cấp tên đăng nhập và email liên kết để khôi phục mật khẩu."
+    }
+}
