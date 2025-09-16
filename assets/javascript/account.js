@@ -281,40 +281,31 @@ function handleCloseInfo(){
     }
 }
 // read barcode
-async function startDetection() {
-     //we start the device's camera
-     let video = document.getElementById('barcode-detection-video');
-     let stream = await navigator.mediaDevices.getUserMedia({ video: {facingMode: "environment"}});
-     video.srcObject = stream;
-     video.play();
- 
-     //for the purpose of this demo, we're only detecting QR codes, but there are plenty of other barcodes formats we could detect
-     //see https://developer.mozilla.org/en-US/docs/Web/API/Barcode_Detection_API#supported_barcode_formats
-     let barcodeDetector = new BarcodeDetector({formats: ["qr_code"] });
- 
-     video.addEventListener('loadedmetadata', async function(){
-        let canvas = document.createElement('canvas');
-        canvas.width = video.videoWidth;
-        canvas.height = video.videoHeight;
-        let context = canvas.getContext('2d');
- 
-        let checkForQrCode = async function(){
-            //we draw the current view from the camera on a canvas
-            context.drawImage(video, 0, 0, canvas.width, canvas.height);
- 
-            //then we pass that canvas to the barcode detector
-            let barcodes = await barcodeDetector.detect(canvas);
-                        
-            if (barcodes.length > 0) {
-                let barcodeData = barcodes[0].rawValue;
-                alert("Detected QR code with the following content: "+barcodeData); 
-            };
-          
-           requestAnimationFrame(checkForQrCode);
-        };
-       
-        checkForQrCode();
-    });
+function captureFrame(){
+	const canvas = document.getElementById('canvas');
+	const video = document.getElementById('video');
+	canvas.width = video.videoWidth;
+	canvas.height = video.videoHeight;
+	canvas.getContext('2d').drawImage(video, 0, 0, video.videoWidth, video.videoHeight); // for drawing the video element on the canvas
+	/** Code to merge image **/
+	const playImage = new Image();
+	playImage.src = 'path to image asset';
+	playImage.onload = () => {
+		const startX = (video.videoWidth / 2) - (playImage.width / 2);
+		const startY = (video.videoHeight / 2) - (playImage.height / 2);
+		canvas.getContext('2d').drawImage(playImage, startX, startY, playImage.width, playImage.height);
+		canvas.toBlob() = (blob) => {
+			// Canvas element gives a callback to listen to the event after blob is prepared from canvas
+			const img = new Image();
+			img.src = window.URL.createObjectUrl(blob); // window object with static function of URL class that can be used to get URL from blob
+		};
+	};
+}
+function handleCheck(){
+    var createChange= document.querySelector('.form-btn-check');
+    createChange.onclick = function(){
+    captureFrame();
+    }
 }
 startDetection();
 getProfileAccount();
